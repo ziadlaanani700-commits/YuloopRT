@@ -1,0 +1,6 @@
+anthropic
+python-telegram-bot
+requests
+edge-tts
+matplotlib
+flask
